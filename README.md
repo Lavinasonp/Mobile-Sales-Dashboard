@@ -11,13 +11,6 @@
 
 This dashboard provides a high-level overview of sales performance using the following Key Performance Indicators (KPIs) and visualizations:
 
-## 📝 Table of Contents
-
-- [Project Overview](#-project-overview)
-- [Key Features](#-key-features)
-- [Tech Stack](#-tech-stack)
-- [Insights & Analysis](#-insights--analysis)
-- [Conclusion](#-conclusion)
 
 ---
 
